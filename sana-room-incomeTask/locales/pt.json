@@ -1,0 +1,23 @@
+{
+	"title":"Tarefa de receita de sala",
+	"reamrk":"O dono da sala pode obter uma certa proporção de diamantes com base na renda de grãos de ouro da sala。",
+	"tab1":"dia",
+	"tab2":"semana",
+	"tab3":"lua",
+	"tableRow1":"Renda de Feijões de Ouro na Sala",
+	"tableRow2":"Proporção de recompensa",
+	"tab1Now":"Receita de quarto de hoje",
+	"tab1Next":"Recompensas esperadas amanhã",
+	"tabTime":"Contagem regressiva para liquidação",
+	"tab1Reward":"Recompensa de faturamento de ontem",
+	"tab2Now":"Receita de quartos esta semana",
+	"tab2Next":"Recompensas estimadas",
+	"tab2Reward":"Recompensa pelo faturamento da semana passada",
+	"tab3Now":"Receita de quartos este mês",
+	"table1Row2":"Requisitos de ancoragem ativa",
+	"table1Row3":"Diamantes de recompensa",
+	"draw":"Receber",
+	"hasdraw":"Recebido",
+	"lastDailyReward":"Recompensa de quarto de ontem",
+	"nodraw":"Não alcançado"
+}

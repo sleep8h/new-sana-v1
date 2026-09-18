@@ -1,0 +1,18 @@
+{
+	"wealth": "财富",
+	"charm": "魅力",
+	"levelTextPrefix": "还需",
+	"levelTextSuffix": "经验到{val}",
+	"subname1": "权限",
+	"level": "等级",
+	"label": "标签",
+	"entry": "进入效果",
+	"subname2": "如何升级？",
+	"charm1": "收到的礼物",
+	"charm2": "接收幸运礼物",
+	"light1": "1 枚硬币 = 1 经验值",
+	"wealth1": "送礼物",
+	"wealth2": "送幸运礼物",
+	"light2": "10 枚硬币 = 1 经验值",
+	"loading": "加载中..."
+}

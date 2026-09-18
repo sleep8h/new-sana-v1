@@ -1,0 +1,40 @@
+{
+	"headTitle":"Recharge",
+	"headInfo":"Please confirm your information",
+	"headAlert":"What is user ID?",
+	"method":"Recharge method",
+	"quantity":"Recharge quantity",
+	"quantityText1":"*The prices include taxes and fees",
+	"quantityText2":"*The following prices fluctuate according to the exchange rate, pleaserefer to the actual price paid",
+	"buyBtn1":"Recharge",
+	"buyBtn2":"FAQ",
+	// mifapay账户信息绑定
+	"bindText1":"billingFirstName",
+	"bindText2":"billingLastName",
+	"bindText3":"billingPhone",
+	"bindText4":"email",
+	"cancelBtn":"cancel",
+	"confirmBtn":"confirm",
+	// 复制mifapay信息
+	"hint":"Hint",
+	"hintText":"Users need to take this code to an offline convenience store, or open a specific wallet app and enter the code to pay.",
+	"copyBtn":"copy",
+	// 弹窗警告
+	"AlertText0":"Pleace enter your pawaID",
+	"AlertText1":"Please check PawaID first",
+	"AlertText2":"First name cannot be empty",
+	"AlertText3":"Last name cannot be empty",
+	"AlertText4":"Phone number cannot be empty",
+	"AlertText5":"Please enter a valid email address",
+	"AlertText6":"copy success!",
+	"AlertText7":"copy fail!",
+	// FAQ
+	"tipsTitle":"Problems you may encounter:",
+	"tipText1":"1. How to check whether the account is received after recharge?",
+	"tipText2":"After recharging, you can go back to the [My]-[Wallet] of the App to check the gold coin balance, and the gold coins recharged here will be credited to the account in real time.",
+	"tipText3":"2. What should I do if the account does not arrive after recharge?",
+	"tipText4":"Please submit your question in the [Message]-[customer service] of the App, and provide the following information, our customer service will help you.",
+	"tipText5":"3. What should I do if I charge the wrong account?",
+	"tipText6":"I'm very sorry, the recharged account cannot be refunded. You can try to contact the ID owner who actually recharged to negotiate with the other party whether you are willing to compensate you for the recharge."
+	// END
+}

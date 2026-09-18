@@ -1,0 +1,22 @@
+{
+  "uni-app": {
+    "scripts": {
+      "dev": {
+        "title": "H5 测试环境",
+        "env": {
+          "UNI_PLATFORM": "h5",
+          "UNI_VITE_API_BASE": "http://apitest.sanalive.online/",
+          "UNI_NODE_ENV": "development"
+        }
+      },
+      "prod": {
+        "title": "H5 生产环境",
+        "env": {
+          "UNI_PLATFORM": "h5",
+          "UNI_VITE_API_BASE": "https://www.rokalive.online/",
+          "UNI_NODE_ENV": "production"
+        }
+      }
+    }
+  }
+}

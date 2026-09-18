@@ -1,0 +1,14 @@
+{
+	"title": "VIP Privileges",
+	"buy1": "Not available for purchase",
+	"buy2": "Purchase",
+	"buy3": "Renew",
+	"buy4": "Upgrade",
+	"buy5": "Upgrade (value overflow)",
+	"buy6": "Location Status",
+	"tag1": "Identification",
+	"tag2": "Exclusive privilege",
+	"ok": "Confirm",
+	"expire":"Expiration date",
+	"load": "Loading"
+  }

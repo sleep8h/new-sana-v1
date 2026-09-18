@@ -1,0 +1,23 @@
+{
+	"title":"Room income task",
+	"reamrk":"The homeowner can receive a certain percentage of diamonds according to the gold bean income of the room.",
+	"tab1":"Daily",
+	"tab2":"Weekly",
+	"tab3":"Monthly",
+	"tableRow1":"Gold Beans Income in the Room",
+	"tableRow2":"Reward ratio",
+	"tab1Now":"Today's room revenue",
+	"tab1Next":"Expected rewards tomorrow",
+	"tabTime":"Settlement Countdown",
+	"tab1Reward":"Yesterday's turnover reward",
+	"tab2Now":"Room revenue this week",
+	"tab2Next":"Estimated Rewards",
+	"tab2Reward":"Last week's turnover reward",
+	"tab3Now":"Room revenue this month",
+	"table1Row2":"Active anchor requirements",
+	"table1Row3":"Reward Diamonds",
+	"draw":"Get Rewards",
+	"hasdraw":"Received",
+	"lastDailyReward":"Yesterday's room revenue",
+	"nodraw":"Not reached"
+}

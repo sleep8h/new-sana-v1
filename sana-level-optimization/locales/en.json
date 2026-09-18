@@ -1,0 +1,18 @@
+{
+	"wealth": "Wealth",
+	"charm": "Charm",
+	"levelTextPrefix": "Need",
+	"levelTextSuffix": "Exp to {val}",
+	"subname1": "Previleges",
+	"level": "Level",
+	"label": "Label",
+	"entry": "Entry Effect",
+	"subname2": "How to upgrade?",
+	"charm1": "Received Gift",
+	"charm2": "Receive Lucky Gifts",
+	"light1": "1 coin = 1EXP",
+	"wealth1": "Send Gift",
+	"wealth2": "Send Lucky Gift",
+	"light2": "10 coins = 1EXP",
+	"loading": "Loading..."
+}

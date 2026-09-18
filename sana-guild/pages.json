@@ -1,0 +1,45 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path" : "pages/agency/index"
+		},
+		{
+			"path" : "pages/list/meberIncome/meberIncome"
+		},
+		{
+			"path" : "pages/list/applyManage/applyManage"
+		},
+		{
+			"path" : "pages/list/memberManage/memberManage"
+		},
+		{
+			"path" : "pages/list/cycleReward/cycleReward"
+		},
+		{
+			"path" : "pages/list/incomeReward/incomeReward"
+		
+		},
+		{
+			"path" : "pages/list/anchor"
+		
+		},
+		{
+			"path" : "components/CustomTable/CustomTable"
+		},
+		{
+			"path" : "pages/list/withdrawRecord/withdrawRecord"
+		},
+		{
+			"path" : "pages/list/subIncome/subIncome"
+		}
+		
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "Guild System - 工会系统",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8",
+		"titleNView": false // 去掉APP、H5的顶部导航
+	},
+	"uniIdRouter": {}
+}

@@ -1,0 +1,23 @@
+{
+	"title":"房间收入任务",
+	"reamrk":"房主可以根据房间的金豆收入获得一定比例的钻石。",
+	"tab1":"日奖励",
+	"tab2":"周奖励",
+	"tab3":"月奖励",
+	"tableRow1":"房间内，金豆收入",
+	"tableRow2":"奖励比例",
+	"tab1Now":"今日房间收入",
+	"tab1Next":"预计明日奖励",
+	"tabTime":"结算倒计时",
+	"tab1Reward":"昨日流水奖励",
+	"tab2Now":"本周房间收入",
+	"tab2Next":"预计奖励",
+	"tab2Reward":"上周流水奖励",
+	"tab3Now":"本月房间收入",
+	"table1Row2":"活跃主播要求",
+	"table1Row3":"奖励钻石",
+	"draw":"领取",
+	"hasdraw":"已领取",
+	"lastDailyReward":"昨日房间收入",
+	"nodraw":"未达成"
+}

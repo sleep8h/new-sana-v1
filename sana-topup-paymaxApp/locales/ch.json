@@ -1,0 +1,40 @@
+{
+	"headTitle":"充值",
+	"headInfo":"请确认您的信息",
+	"headAlert":"什么是用户 ID？",
+	"method":"充值方式",
+	"quantity":"充值数量",
+	"quantityText1":"*价格包含税金及费用",
+	"quantityText2":"*以下价格根据汇率波动，请以实际支付价格为准",
+	"buyBtn1":"充值",
+	"buyBtn2":"常问问题",
+	// mifapay账户信息绑定
+	"bindText1":"名",
+	"bindText2":"姓",
+	"bindText3":"绑定电话",
+	"bindText4":"绑定邮箱",
+	"cancelBtn":"取消",
+	"confirmBtn":"确认绑定",
+	// 复制mifapay信息
+	"hint":"提示",
+	"hintText":"用户需要携带此码前往线下便利店，或者打开特定的钱包应用并输入代码即可付款。",
+	"copyBtn":"复制",
+	// 弹窗警告
+	"AlertText0":"请输入pawaID",
+	"AlertText1":"请先检查 PawaID",
+	"AlertText2":"名字不能为空",
+	"AlertText3":"姓氏不能为空",
+	"AlertText4":"电话不能为空",
+	"AlertText5":"请输入有效的电子邮件地址",
+	"AlertText6":"复制成功",
+	"AlertText7":"复制失败!",
+	// FAQ
+	"tipsTitle":"您可能遇到的问题：",
+	"tipText1":"1、充值后如何查看账户是否到账？?",
+	"tipText2":"充值完成后您可以回到App的【我的】-【钱包】查看金币余额，这里充值的金币将会实时到账。",
+	"tipText3":"2、充值后账款未到账怎么办？",
+	"tipText4":"请在App内【留言】-【客服】提交您的问题，并提供以下信息，我们的客服将为您提供帮助。",
+	"tipText5":"3. 充值到错误账户怎么办",
+	"tipText6":"非常抱歉，充值账户无法退款，您可以尝试联系实际充值的ID主人，与对方协商是否愿意补偿您充值款项。"
+	// END
+}

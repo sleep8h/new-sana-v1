@@ -1,0 +1,18 @@
+{
+	"wealth":"Fortuna",
+	"charm":"Charme",
+	"levelTextPrefix": "Need",
+	"levelTextSuffix": "Exp para {val}",
+	"subname1":"Privilégios",
+	"level":"Nível",
+	"label":"Rótulo",
+	"entry":"Efeito de entrada",
+	"subname2":"Como atualizar?",
+	"charm1":"Presente recebido",
+	"charm2": "Receba presentes de sorte",
+	"light1":"1 moeda = 1EXPP",
+	"wealth1":"Enviar presente",
+	"wealth2":"Enviar presente da sorte",
+	"light2":"10 moedas = 1EXP",
+	"loading":"Carregando..."
+}
