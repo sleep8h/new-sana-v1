@@ -89,7 +89,7 @@
         <view class="exchange-tip-title">{{ $t("tip") }}</view>
         <view class="exchange-tip-userInfo">
           <view class="exchange-img">
-            <img :src="userData.avatar || '../../../static/pawa_avatar.png'" alt="" />
+            <img :src="userData.avatar" alt="" />
           </view>
           <view class="exchange-tip-user-info">
             <text>{{ userData.nick }}</text>
@@ -111,7 +111,7 @@
         <view class="exchange-tip-title">{{ $t("tip") }}</view>
         <view class="exchange-tip-userInfo">
           <view class="exchange-img">
-            <img :src="trUserData.avatar || '../../../static/pawa_avatar.png'" alt="" />
+            <img :src="trUserData.avatar" alt="" />
           </view>
           <view class="exchange-tip-user-info">
             <text>{{ trUserData.nick }}</text>

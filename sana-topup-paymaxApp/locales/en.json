@@ -20,8 +20,8 @@
 	"hintText":"Users need to take this code to an offline convenience store, or open a specific wallet app and enter the code to pay.",
 	"copyBtn":"copy",
 	// 弹窗警告
-	"AlertText0":"Pleace enter your pawaID",
-	"AlertText1":"Please check PawaID first",
+	"AlertText0":"Pleace enter your sanaID",
+	"AlertText1":"Please check SanaID first",
 	"AlertText2":"First name cannot be empty",
 	"AlertText3":"Last name cannot be empty",
 	"AlertText4":"Phone number cannot be empty",

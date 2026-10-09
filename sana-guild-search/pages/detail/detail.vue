@@ -16,7 +16,7 @@
 					<view class="list-item-more">
 						<view class="left-list-detail-more">
 							<view class="list-img-more">
-								<img :src="detailList.coverPicUrl || '/guildSearch/static/pawa_avatar.png'" alt="" />
+								<img :src="detailList.coverPicUrl" alt="" />
 							</view>
 							<!--  -->
 							<view class="list-info-more">

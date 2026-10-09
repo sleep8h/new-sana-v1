@@ -4,7 +4,7 @@
 			<view class="test-box">
 
 				<view class="test-title">
-					①通过PAWAID查询
+					①通过SANAID查询
 				</view>
 				<view class="test-list-item" >
 					<label for="">选择用户</label>
@@ -17,8 +17,8 @@
 					</view>
 				</view>
 				<view class="test-list-item">
-					<label for="UID:">PAWAID:</label>
-					<input type="number" v-model="pawaid" placeholder="change pawaid" @blur="getTestFindUser"
+					<label for="UID:">SANAID:</label>
+					<input type="number" v-model="sanaid" placeholder="change sanaid" @blur="getTestFindUser"
 						@confirm="getTestFindUser" />
 				</view>
 				<view class="test-list-item" v-if="isTestShow">

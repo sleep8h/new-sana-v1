@@ -20,8 +20,8 @@
 	"hintText":"用户需要携带此码前往线下便利店，或者打开特定的钱包应用并输入代码即可付款。",
 	"copyBtn":"复制",
 	// 弹窗警告
-	"AlertText0":"请输入pawaID",
-	"AlertText1":"请先检查 PawaID",
+	"AlertText0":"请输入sanaID",
+	"AlertText1":"请先检查 SanaID",
 	"AlertText2":"名字不能为空",
 	"AlertText3":"姓氏不能为空",
 	"AlertText4":"电话不能为空",

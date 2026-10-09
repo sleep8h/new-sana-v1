@@ -73,6 +73,6 @@
         "router" : {
             "base" : "/payForApp/"
         },
-        "title" : "Pawa-pay"
+        "title" : "pay"
     }
 }

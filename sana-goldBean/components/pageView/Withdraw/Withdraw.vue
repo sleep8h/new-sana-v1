@@ -6,7 +6,7 @@
         <view class="card-item" v-if="withdrawType">
           <view class="user-info">
             <view class="user-avatar">
-              <img :src="cardData.avatar || '../../goldBean/static/pawa_avatar.png'" alt="" />
+              <img :src="cardData.avatar" alt="" />
             </view>
             <view class="user-info-text">
               <text class="username-weight">{{ cardData.nick || "USERNAME" }}</text>
@@ -26,7 +26,7 @@
         <view class="card-item" v-else>
           <view class="user-info">
             <view class="user-avatar">
-              <img :src="cardData.guildInfoVO.avatar || '../../goldBean/static/pawa_avatar.png'" alt="" />
+              <img :src="cardData.guildInfoVO.avatar" alt="" />
             </view>
             <view class="user-info-text">
               <text class="username-weight">{{ cardData.guildInfoVO.nick || "GuildName" }}</text>

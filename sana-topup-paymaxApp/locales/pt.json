@@ -1,40 +1,40 @@
 {
-	"headTitle":"Recarregar",
-	"headInfo":"Por favor confirme suas informações",
-	"headAlert":"O que é ID de usuário?",
-	"method":"Método de recarga",
-	"quantity":"Quantidade de recarga",
-	"quantityText1":"*Os preços incluem impostos e taxas",
-	"quantityText2":"*Os preços a seguir variam de acordo com a taxa de câmbio, consulte o preço real pago",
-	"buyBtn1":"Recarregar",
-	"buyBtn2":"Perguntas frequentes",
-	// mifapay账户信息绑定
-	"bindText1":"Primeiro nome",
-	"bindText2":"Sobrenome",
-	"bindText3":"Telefone",
-	"bindText4":"E-mail",
-	"cancelBtn":"cancelar",
-	"confirmBtn":"confirmar",
-	// 复制mifapay信息
-	"hint":"Dica",
-	"hintText":"Os usuários precisam levar esse código a uma loja de conveniência offline ou abrir um aplicativo de carteira específico e inserir o código para pagar.",
-	"copyBtn":"cópia",
-	// 弹窗警告
-	"AlertText0":"Por favor, insira seu pawaID",
-	"AlertText1":"Por favor, verifique o PawaID primeiro",
-	"AlertText2":"O primeiro nome não pode estar vazio",
-	"AlertText3":"O sobrenome não pode estar vazio",
-	"AlertText4":"O número de telefone não pode estar vazio",
-	"AlertText5":"Por favor, insira um endereço de e-mail válido",
-	"AlertText6":"cópia bem sucedida!",
-	"AlertText7":"falha na cópia!",
-	// FAQ
-	"tipsTitle":"Problemas que você pode encontrar:",
-	"tipText1":"1. Como verificar se a conta foi recebida após a recarga?",
-	"tipText2":"Após a recarga, você pode voltar para [Meu]-[Carteira] do aplicativo para verificar o saldo de moedas de ouro, e as moedas de ouro recarregadas aqui serão creditadas na conta em tempo real.",
-	"tipText3":"2. O que devo fazer se a conta não chegar após a recarga?",
-	"tipText4":"Por favor, envie sua pergunta em [Mensagem]-[atendimento ao cliente] do aplicativo e forneça as seguintes informações, nosso atendimento ao cliente irá ajudá-lo.",
-	"tipText5":"3. O que devo fazer se cobrar na conta errada",
-	"tipText6":"Sinto muito, a conta recarregada não pode ser reembolsada. Você pode tentar entrar em contato com o proprietário do ID que realmente recarregou para negociar com a outra parte se você está disposto a compensá-lo pela recarga."
-	// END
+  "headTitle": "Recarregar",
+  "headInfo": "Por favor confirme suas informações",
+  "headAlert": "O que é ID de usuário?",
+  "method": "Método de recarga",
+  "quantity": "Quantidade de recarga",
+  "quantityText1": "*Os preços incluem impostos e taxas",
+  "quantityText2": "*Os preços a seguir variam de acordo com a taxa de câmbio, consulte o preço real pago",
+  "buyBtn1": "Recarregar",
+  "buyBtn2": "Perguntas frequentes",
+  // mifapay账户信息绑定
+  "bindText1": "Primeiro nome",
+  "bindText2": "Sobrenome",
+  "bindText3": "Telefone",
+  "bindText4": "E-mail",
+  "cancelBtn": "cancelar",
+  "confirmBtn": "confirmar",
+  // 复制mifapay信息
+  "hint": "Dica",
+  "hintText": "Os usuários precisam levar esse código a uma loja de conveniência offline ou abrir um aplicativo de carteira específico e inserir o código para pagar.",
+  "copyBtn": "cópia",
+  // 弹窗警告
+  "AlertText0": "Por favor, insira seu sanaID",
+  "AlertText1": "Por favor, verifique o SanaID primeiro",
+  "AlertText2": "O primeiro nome não pode estar vazio",
+  "AlertText3": "O sobrenome não pode estar vazio",
+  "AlertText4": "O número de telefone não pode estar vazio",
+  "AlertText5": "Por favor, insira um endereço de e-mail válido",
+  "AlertText6": "cópia bem sucedida!",
+  "AlertText7": "falha na cópia!",
+  // FAQ
+  "tipsTitle": "Problemas que você pode encontrar:",
+  "tipText1": "1. Como verificar se a conta foi recebida após a recarga?",
+  "tipText2": "Após a recarga, você pode voltar para [Meu]-[Carteira] do aplicativo para verificar o saldo de moedas de ouro, e as moedas de ouro recarregadas aqui serão creditadas na conta em tempo real.",
+  "tipText3": "2. O que devo fazer se a conta não chegar após a recarga?",
+  "tipText4": "Por favor, envie sua pergunta em [Mensagem]-[atendimento ao cliente] do aplicativo e forneça as seguintes informações, nosso atendimento ao cliente irá ajudá-lo.",
+  "tipText5": "3. O que devo fazer se cobrar na conta errada",
+  "tipText6": "Sinto muito, a conta recarregada não pode ser reembolsada. Você pode tentar entrar em contato com o proprietário do ID que realmente recarregou para negociar com a outra parte se você está disposto a compensá-lo pela recarga."
+  // END
 }

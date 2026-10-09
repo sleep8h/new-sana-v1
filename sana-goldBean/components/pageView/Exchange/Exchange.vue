@@ -4,7 +4,7 @@
     <view class="exchange-card">
       <view class="exchange-user-info">
         <view class="exchange-user-avatar">
-          <img :src="cardData.avatar || '../../goldBean/static/pawa_avatar.png'" alt="" />
+          <img :src="cardData.avatar" alt="" />
         </view>
         <view class="exchange-info-text">
           <text class="exchange-weight">{{ cardData.nick || "USERNAME" }}</text>
