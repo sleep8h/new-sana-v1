@@ -1,6 +1,11 @@
 <template>
   <view
-    :class="['table-container', cardType == 0 ? 'wealth-border' : 'charm-border', cardType == 0 ? 'wealth-text' : 'charm-text',]">
+    :class="[
+      'table-container',
+      cardType == 0 ? 'wealth-border' : 'charm-border',
+      cardType == 0 ? 'wealth-text' : 'charm-text',
+    ]"
+  >
     <!-- 表头 -->
     <view :class="['table-header', cardType == 0 ? 'wealth-bg' : 'charm-bg']">
       <view v-for="(col, index) in columns" :key="index" :class="['header-cell', cardType == 0 ? 'wealth-line' : '']">
@@ -11,18 +16,26 @@
     <!-- 表格内容 -->
     <view class="table-body">
       <view v-for="(row, rowIndex) in rows" :key="rowIndex" class="table-row">
-        <view v-for="(col, colIndex) in columns" :key="colIndex"
-          :class="['table-cell', cardType == 0 ? 'wealth-line' : 'charm-line']">
+        <view
+          v-for="(col, colIndex) in columns"
+          :key="colIndex"
+          :class="['table-cell', cardType == 0 ? 'wealth-line' : 'charm-line']"
+        >
           <view v-if="getColumnKey(colIndex) == 'level'" class="level-cell">
             <text class="level-text">{{ row[getColumnKey(colIndex)] }}</text>
             <text v-if="row.exp" class="exp-text">({{ row.exp }})</text>
           </view>
-          <img v-else :class="getColumnKey(colIndex) == 'picUrl' ? 'effect-img' : 'label-img'" :src="row[getColumnKey(colIndex)]" alt="" @click="getPreviewImage(row[getColumnKey(colIndex)])" />
+          <img
+            v-else
+            :class="getColumnKey(colIndex) == 'picUrl' ? 'effect-img' : 'label-img'"
+            :src="row[getColumnKey(colIndex)]"
+            alt=""
+            @click="getPreviewImage(row[getColumnKey(colIndex)])"
+          />
         </view>
       </view>
     </view>
   </view>
-
 </template>
 
 <script>
@@ -41,19 +54,19 @@ export default {
     },
     cardType: {
       type: Number,
-      default: 0
-    }
+      default: 0,
+    },
   },
   methods: {
     getPreviewImage(val) {
-      this.$emit('getPreviewImage', val)
+      this.$emit("getPreviewImage", val);
     },
     getColumnKey(colIndex) {
       // 根据列索引返回对应的属性键名
-      const keyMap = ['level', 'iconUrl', 'picUrl'];
+      const keyMap = ["level", "iconUrl", "picUrl"];
       return keyMap[colIndex];
-    }
-  }
+    },
+  },
 };
 </script>
 
@@ -64,17 +77,15 @@ export default {
   box-sizing: border-box;
   overflow: hidden;
   border-radius: 10px;
-
 }
 
 .charm-border {
-  border: 1px solid #FF67AA;
+  border: 1px solid #ff67aa;
 }
 
 .wealth-border {
-  border: 1px solid #FFCA67;
+  border: 1px solid #ffca67;
 }
-
 
 .wealth-line {
   border: 1px solid rgba(221, 183, 93, 0.1);
@@ -85,25 +96,24 @@ export default {
 }
 
 .wealth-text {
-  color: #FFDFA4;
+  color: #ffdfa4;
 }
 
 .charm-text {
-  color: #FFA4CD;
+  color: #ffa4cd;
 }
-
 
 .table-header {
   display: flex;
 }
 
 .wealth-bg {
-  background: url('@/static/table-wealth.png') no-repeat;
+  background: url("@/static/table-wealth.png") no-repeat;
   background-size: 100% 100%;
 }
 
 .charm-bg {
-  background: url('@/static/table-bg.png') no-repeat;
+  background: url("@/static/table-bg.png") no-repeat;
   background-size: 100% 100%;
 }
 
@@ -147,7 +157,7 @@ export default {
 
 .table-cell .effect-img {
   width: 90%;
-  height: 100%;
+  height: auto;
 }
 
 .level-cell {
