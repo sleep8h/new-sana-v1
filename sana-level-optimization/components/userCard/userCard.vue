@@ -1,27 +1,20 @@
 <template>
   <view :class="['level-cardBox', cardType == 0 ? 'bk-wealth' : 'bk-charm']">
     <view :class="['level-avatar', language != 'ar' ? 'lt-box' : 'rt-box']">
-      <img :src="data.avatar" alt="" v-if="data.avatar != '' && data.avatar != null" />
+      <view class="avatar-frame"></view>
+      <img class="avatar" :src="data.avatar" alt="" v-if="data.avatar != '' && data.avatar != null" />
       <img :src="defaultPic" alt="" v-else />
     </view>
     <view class="level-top">
       <view class="level-space"></view>
       <view class="level-info">
         <view class="level-row1">
-          <view :class="['user-name', cardType == 0 ? 'name-wealth' : 'name-charm']">
-            {{ data.nick || "sana user" }}
-          </view>
-          <view class="level-tag">
-            <img :src="data.grpIconUrl" alt="" v-if="data.grpIconUrl != '' && data.grpIconUrl != null" />
-          </view>
+          <view class="user-name">{{ data.nick || "sana user" }}</view>
         </view>
-        <!-- Need <text :class="['light-text',cardType == 0 ? 'light-wealth' : 'light-charm']">30000</text> Exp to Lv.19 -->
         <view class="level-row2">
           <text>
             {{ $t("levelTextPrefix") }}
-            <text :class="['light-text', cardType == 0 ? 'light-wealth' : 'light-charm']">{{
-              data.leftExperienceValue || 0
-            }}</text>
+            <text class="light-text">{{ data.leftExperienceValue || 0 }}</text>
             {{ $t("levelTextSuffix", { val: data.nextLevelName || 0 }) }}
           </text>
         </view>
@@ -75,48 +68,56 @@ export default {
 <style lang="scss">
 .level-cardBox {
   width: 100%;
-  height: 9rem;
-  background: #fff;
-  border-radius: 10px;
+  height: 151.5px;
+  border-radius: 4px;
   position: relative;
-  padding: 1rem;
+  padding: 15px 0 21px;
   box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  .level-avatar {
+    width: 87.5px;
+    height: 90px;
+    position: absolute;
+    top: -25.5px;
+    .avatar-frame {
+      position: absolute;
+      width: 87.5px;
+      height: 90px;
+      top: 0;
+      left: 0;
+      background: url("@/static/new/avatar-frame.png") no-repeat;
+      background-size: 100% 100%;
+      z-index: 10;
+    }
+    .avatar {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      z-index: 9;
+    }
+  }
+  .lt-box {
+    left: 0;
+  }
+  .rt-box {
+    right: 0;
+  }
 }
-
 .bk-wealth {
-  background: url("@/static/bk-wealth@2x.png") no-repeat;
-  background-size: 100% 100%;
-  color: #c5ac83;
+  background: url("@/static/new/wealth-card-bg.png") no-repeat;
+  background-size: cover;
+  color: #ffffff;
 }
 
 .bk-charm {
-  background: url("@/static/bk-charm@2x.png") no-repeat;
-  background-size: 100% 100%;
-  color: #c583a1;
-}
-
-.name-wealth {
-  color: #ffdfa4;
-}
-
-.name-charm {
-  color: #ffa4cd;
-}
-
-.light-wealth {
-  color: #ddbf26 !important;
-}
-
-.light-charm {
-  color: #d01381 !important;
-}
-
-.out-charm {
-  background: rgba(255, 127, 188, 0.3);
-}
-
-.in-charm {
-  background: linear-gradient(137deg, #c02a73 0%, #ff67aa 100%);
+  background: url("@/static/new/charm-card-bg.png") no-repeat;
+  background-size: cover;
+  color: #ffffff;
 }
 
 .out-wealth {
@@ -127,80 +128,50 @@ export default {
   background: linear-gradient(137deg, #c0862a 0%, #ffca67 100%);
 }
 
-.level-avatar {
-  width: 4.5rem;
-  height: 4.5rem;
-  border: 2px solid #fff;
-  border-radius: 50%;
-  position: absolute;
-  top: -1rem;
-
-  img {
-    width: 100%;
-    height: 100%;
-    border-radius: 50%;
-  }
-}
-
-.lt-box {
-  left: 1rem;
-}
-
-.rt-box {
-  right: 1rem;
-}
-
 .level-top {
   width: 100%;
-  height: 4rem;
+  height: 39px;
   display: flex;
   justify-content: space-around;
   align-items: center;
 
   .level-space {
-    width: 6rem;
+    width: 91.5px;
     height: 100%;
   }
 
   .level-info {
-    width: calc(100% - 5rem);
+    width: calc(100% - 91.5px);
     height: 100%;
     display: flex;
     flex-direction: column;
-    padding: 0 0.2rem;
     box-sizing: border-box;
 
     .level-row1 {
       width: 100%;
-      margin-bottom: 5px;
+      height: 21px;
       display: flex;
-
+      justify-content: flex-start;
+      align-items: center;
       .user-name {
-        font-size: 1.1rem;
-        font-weight: 600;
-        max-width: calc(100% - 3rem);
+        font-size: 12px;
+        font-weight: normal;
+        max-width: 100%;
+        line-height: 21px;
         white-space: nowrap;
         overflow: hidden;
         text-overflow: ellipsis;
-      }
-
-      .level-tag {
-        width: 3rem;
-        height: 1.5rem;
-        margin: 0 10px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
+        color: #ffffff;
       }
     }
 
     .level-row2 {
-      font-size: 0.85rem;
-
+      font-size: 13px;
+      font-weight: 400;
+      color: #929292;
       .light-text {
-        font-weight: 600;
-        font-size: 0.75rem;
-        // margin: 0 5px;
+        font-size: 13px;
+        color: #ffd17c;
       }
     }
   }
@@ -208,8 +179,9 @@ export default {
 
 .level-bottom {
   width: 100%;
-  height: calc(100% - 4rem);
+  height: 42px;
   box-sizing: border-box;
+  padding: 0 28.5px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -217,29 +189,35 @@ export default {
 
   .level-text {
     width: 100%;
-    height: 2rem;
+    height: 21px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    font-size: 0.85rem;
-    margin-bottom: 5px;
+    font-size: 15px;
   }
 
   .progress-comp-box {
     width: 100%;
-    height: 1rem;
+    height: 21px;
     display: flex;
-    flex-direction: column;
     align-items: center;
+    justify-content: center;
 
     .progress-line-container {
       width: 100%;
-      height: 10px;
+      height: 7px;
       border-radius: 5px;
-
+      background: #393333;
       .progress-line {
         height: 100%;
+        height: 7px;
         border-radius: 5px;
+      }
+      .out-charm {
+        background: linear-gradient(90deg, #f2e1ab 0%, #ffab58 100%);
+      }
+      .in-charm {
+        background: linear-gradient(90deg, #ffaca5 0%, #ff70b4 100%);
       }
     }
   }

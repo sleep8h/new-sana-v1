@@ -52,7 +52,9 @@
             </view>
             <view class="gift-box">
               <view v-for="(gift, gIndex) in item.gifts" :key="gIndex" class="gift-item">
-                <view :class="['gift-img', index === 0 ? 'gift-wealth' : 'gift-charm']"></view>
+                <view :class="['gift-img', index === 0 ? 'gift-wealth' : 'gift-charm']">
+                  <img src="@/static/new/gift-icon.png" alt="" />
+                </view>
                 <view class="gift-right">
                   <text :class="['weight-text', index === 0 ? 'gift-wealthText' : 'gift-charmText']">
                     {{ $t(gift.name) }}
@@ -327,53 +329,59 @@ export default {
           padding: 0 1rem;
           box-sizing: border-box;
 
-          .card-viewBox,
-          .sub-viewBox {
-            margin-top: 1rem;
+          .card-viewBox {
+            margin-top: 25.5px;
           }
 
           .gift-box {
+            margin-top: 15px;
             .gift-item {
               width: 100%;
               display: flex;
-              margin-bottom: 0.5rem;
+              margin-bottom: 16.5px;
               .gift-img {
-                width: 3rem;
-                height: 3rem;
+                width: 40.5px;
+                height: 40.5px;
                 border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                > img {
+                  width: 22px;
+                  height: 22px;
+                }
                 &.gift-wealth {
-                  background: url("@/static/icon-wealth@2x.png") no-repeat;
-                  background-size: 100% 100%;
+                  background: url("@/static/new/wealth-gift-bg.png") no-repeat;
+                  background-size: cover;
                 }
                 &.gift-charm {
-                  background: url("@/static/icon-charm@2x.png") no-repeat;
-                  background-size: 100% 100%;
+                  background: url("@/static/new/charm-gift-bg.png") no-repeat;
+                  background-size: cover;
                 }
               }
               .gift-right {
                 width: calc(100% - 4rem);
-                padding: 0 1rem;
+                padding: 0 9.5px;
                 box-sizing: border-box;
                 display: flex;
                 flex-direction: column;
                 justify-content: center;
                 .weight-text {
-                  font-weight: 600;
-                  font-size: 0.95rem;
+                  font-size: 15px;
                   &.gift-wealthText {
-                    color: #ffdfa4;
+                    color: #ffcb9e;
                   }
                   &.gift-charmText {
-                    color: #ffa4cd;
+                    color: #ff9ec5;
                   }
                 }
                 .light-text {
-                  font-size: 0.8rem;
+                  font-size: 12px;
                   &.light-wealth {
-                    color: #c5ac83;
+                    color: #ffcb9e;
                   }
                   &.light-charm {
-                    color: #c583a1;
+                    color: #ff9ec5;
                   }
                 }
               }
@@ -423,7 +431,7 @@ export default {
       background-size: cover;
     }
     .tabPage {
-      height: 927px;
+      height: 972px;
     }
   }
 
