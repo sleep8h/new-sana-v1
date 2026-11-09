@@ -73,7 +73,7 @@ export default {
             // 素材视频链接
             src: that.url,
             // 素材配置json对象
-            config: config,
+            config: this.config,
             width: this.width,
             height: this.height,
             // 同素材生成工具中配置的保持一致
