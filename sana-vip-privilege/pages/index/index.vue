@@ -44,6 +44,7 @@
               <!-- vipList[index] -->
               <vipPage
                 :vipId="index"
+                :isActive="tabIndex === index"
                 :nowVipId="vipIndex"
                 :expireTime="userData?.expirationTimestamp || 0"
                 :data="vipList[index]"
@@ -369,7 +370,7 @@ export default {
             this.vipIndex = this.userData.vipId - 1;
 
             if (nowVipIndex != null) {
-              this.getTabButton(nowVipIndex);
+              this.getTabButton(nowVipIndex || 1);
             } else {
               this.getTabButton(1);
             }

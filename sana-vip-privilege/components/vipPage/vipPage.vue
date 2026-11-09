@@ -3,6 +3,7 @@
     <view class="vip-level-animal">
       <view class="vip-animal">
         <vap
+          v-if="isActive"
           :key="vipId"
           :url="getUrl(vipId + 1)"
           :config="getConfig(vipId + 1)"
@@ -98,6 +99,10 @@ export default {
     vipId: {
       type: Number,
       default: 0,
+    },
+    isActive: {
+      type: Boolean,
+      default: true,
     },
     data: {
       type: Object,
