@@ -119,7 +119,6 @@ export default {
     return {
       // ticket: uni.getStorageSync('ticket'),
       // uid: uni.getStorageSync('uid'),
-      fee: uni.getStorageSync("tabConf").fee,
       // language: uni.getStorageSync('language'),
       pawaId: "",
       toUid: 0, //转账对方uid
@@ -148,6 +147,13 @@ export default {
     },
     dirChange() {
       return this.$store.state.dirChange;
+    },
+    // 手续费费率：实时从缓存读取，避免组件初始化时接口尚未返回导致 undefined
+    fee() {
+      const tabConf = uni.getStorageSync("tabConf") || {};
+      // 接口返回 fee 已是小数（如 0.01 表示 1%），直接参与计算；取不到时兜底 0.01
+      const fee = Number(tabConf.fee);
+      return isNaN(fee) || fee === 0 ? 0.01 : fee;
     },
     // 总费用
     sumSurpls() {
