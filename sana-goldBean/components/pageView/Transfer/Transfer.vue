@@ -14,20 +14,21 @@
       <view class="tranfer-input-box">
         <view class="input-box">
           <label for="" class="input-label-filed">{{ $t("trFiled1") }}</label>
-          <view class="input-field-box input-field-index1">
+          <view class="input-field-box input-field-index1" @click="focusIdInput">
             <view class="input-index1">
               <!-- blur失焦出发，confirm确认触发 @confirm="getCheckUser" -->
               <input
                 type="number"
                 :placeholder="$t('trplaceholder1')"
                 v-model="pawaId"
+                :focus="idFocus"
                 @blur="getCheckUser"
               />
               <!--  ? hasId : '' -->
               <view
                 class="cancel-icon"
                 v-if="this.pawaId != ''"
-                @click="clearID"
+                @click.stop="clearID"
               ></view>
             </view>
           </view>
@@ -52,7 +53,7 @@
         <!-- collospe end-->
         <view class="input-box">
           <label for="" class="input-label-filed">{{ $t("trFiled2") }}</label>
-          <view class="input-field-box input-field-index2">
+          <view class="input-field-box input-field-index2" @click="focusAmountInput">
             <view class="input-index2">
               <!-- @confirm="validateCashMount" -->
               <input
@@ -60,12 +61,13 @@
                 v-model.number="cashMount"
                 min="500000"
                 :placeholder="$t('trplaceholder2')"
+                :focus="amountFocus"
                 @blur="validateCashMount"
               />
               <view
                 class="cancel-icon"
                 v-if="hasNum"
-                @click="clearNum()"
+                @click.stop="clearNum()"
               ></view>
             </view>
             <!-- formatToK(handFree) -->
@@ -132,6 +134,8 @@ export default {
       isToastVisible: false,
       toastMessage: "",
       toastWidth: 300, // 自定义宽度
+      amountFocus: false, // 控制金额输入框聚焦
+      idFocus: false, // 控制收款方ID输入框聚焦
     };
   },
   computed: {
@@ -272,6 +276,20 @@ export default {
     clearNum() {
       this.cashMount = "";
       this.hasNum = false;
+    },
+    // 点击整个灰色区域聚焦金额输入框
+    focusAmountInput() {
+      this.amountFocus = false;
+      this.$nextTick(() => {
+        this.amountFocus = true;
+      });
+    },
+    // 点击整个灰色区域聚焦收款方ID输入框
+    focusIdInput() {
+      this.idFocus = false;
+      this.$nextTick(() => {
+        this.idFocus = true;
+      });
     },
     // 数字转字符串
     formatNumber(number) {
