@@ -412,7 +412,7 @@ export default {
     getBack() {
       if (this.platform === "ios") {
         console.log("执行ios回退");
-        WKWebViewJavascriptBridge.callHandler("backToFront");
+        window.webkit.messageHandlers.backToFront.postMessage(null);
       } else if (this.platform === "android") {
         console.log("执行andriod回退");
         WebViewJavascriptBridge.backToFront(null, null);
