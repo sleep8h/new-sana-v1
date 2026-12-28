@@ -214,7 +214,7 @@ export default {
   },
   data() {
     return {
-      defaultSana: "https://apitest.makilive.com/asset/image/sana_icon.png",
+      defaultSana: "http://apitest.makilive.com/asset/image/sana_icon.png",
       listItems: [
         {
           key: "cycleReward",

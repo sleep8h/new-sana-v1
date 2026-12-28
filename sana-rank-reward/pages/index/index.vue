@@ -314,7 +314,7 @@ export default {
 
 .main-wealth {
   background: url("@/static/wealth-bg.png") no-repeat;
-  /* background: url('https://apitest.makilive.com/p/rankReward/pic/wealth-bg.png') no-repeat; */
+  /* background: url('http://apitest.makilive.com/p/rankReward/pic/wealth-bg.png') no-repeat; */
   background-size: 100% 100%;
   will-change: transform;
   -webkit-backface-visibility: hidden;
@@ -323,7 +323,7 @@ export default {
 
 .main-charm {
   background: url("@/static/charm-bg.png") no-repeat;
-  /* background: url('https://apitest.makilive.com/p/rankReward/pic/charm-bg.png') no-repeat; */
+  /* background: url('http://apitest.makilive.com/p/rankReward/pic/charm-bg.png') no-repeat; */
   background-size: 100% 100%;
   will-change: transform;
   -webkit-backface-visibility: hidden;
@@ -332,7 +332,7 @@ export default {
 
 .main-room {
   background: url("@/static/room-bg.png") no-repeat;
-  /* background: url('https://apitest.makilive.com/p/rankReward/pic/room-bg.png') no-repeat; */
+  /* background: url('http://apitest.makilive.com/p/rankReward/pic/room-bg.png') no-repeat; */
   background-size: 100% 100%;
   will-change: transform;
   -webkit-backface-visibility: hidden;
@@ -341,7 +341,7 @@ export default {
 
 .main-agency {
   background: url("@/static/agency-bg.png") no-repeat;
-  /* background: url('https://apitest.makilive.com/p/rankReward/pic/agency-bg.png') no-repeat; */
+  /* background: url('http://apitest.makilive.com/p/rankReward/pic/agency-bg.png') no-repeat; */
   background-size: 100% 100%;
   will-change: transform;
   -webkit-backface-visibility: hidden;

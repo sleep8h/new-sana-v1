@@ -144,7 +144,7 @@ import InputFile from "../../components/InputFile/InputFile.vue";
 export default {
   data() {
     return {
-      defaultPic: "https://apitest.makilive.com/asset/image/sana_icon.png",
+      defaultPic: "http://apitest.makilive.com/asset/image/sana_icon.png",
       dirChange: uni.getStorageSync("dirChange"),
       safeTop: uni.getStorageSync("safeTop") || 0,
       safeBottom: uni.getStorageSync("safeBottom") || 0,

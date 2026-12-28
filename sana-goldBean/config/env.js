@@ -1,23 +1,23 @@
 // 获取环境变量
 let env = "development";
-let baseApi = "https://apitest.makilive.com";
+let baseApi = "http://apitest.makilive.com";
 
 // 尝试从不同来源获取环境变量
 try {
   // 尝试从 import.meta.env 获取
   if (import.meta.env && import.meta.env.UNI_NODE_ENV) {
     env = import.meta.env.UNI_NODE_ENV;
-    baseApi = import.meta.env.UNI_VITE_API_BASE || "https://apitest.makilive.com";
+    baseApi = import.meta.env.UNI_VITE_API_BASE || "http://apitest.makilive.com";
   }
   // 尝试从 process.env 获取
   else if (process.env && process.env.UNI_NODE_ENV) {
     env = process.env.UNI_NODE_ENV;
-    baseApi = process.env.UNI_VITE_API_BASE || "https://apitest.makilive.com";
+    baseApi = process.env.UNI_VITE_API_BASE || "http://apitest.makilive.com";
   }
   // 尝试从 window 对象获取
   else if (window && window.__UNI_ENV__) {
     env = window.__UNI_ENV__;
-    baseApi = window.__UNI_API_URL__ || "https://apitest.makilive.com";
+    baseApi = window.__UNI_API_URL__ || "http://apitest.makilive.com";
   }
 } catch (e) {
   console.error("获取环境变量失败:", e);
@@ -35,7 +35,7 @@ console.log("当前环境变量来源:", {
 const envConfig = {
   development: {
     env: "development",
-    baseApi: "https://apitest.makilive.com/",
+    baseApi: "http://apitest.makilive.com/",
   },
   production: {
     env: "production",

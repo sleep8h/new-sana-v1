@@ -184,7 +184,7 @@ export default {
       safeTop: uni.getStorageSync("safeTop") || 0,
       safeBottom: uni.getStorageSync("safeBottom") || 0,
       safeContent: uni.getStorageSync("safeContent") || 0,
-      defaultPic: "https://apitest.makilive.com/asset/image/sana_icon.png",
+      defaultPic: "http://apitest.makilive.com/asset/image/sana_icon.png",
       columns: [this.$t("in-column1"), this.$t("in-column2"), this.$t("in-column3")],
       agentData: {},
       anchorData: {},

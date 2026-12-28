@@ -4,7 +4,7 @@ import currentConfig from "../config/env.js";
 // 使用环境配置中的 API 基础 URL
 const apiBaseUrl = currentConfig.baseApi;
 
-// const testBaseUrl = "https://apitest.makilive.com/";
+// const testBaseUrl = "http://apitest.makilive.com/";
 
 // const prodBaseUrl = 'https://api.sanalive.online/';
 

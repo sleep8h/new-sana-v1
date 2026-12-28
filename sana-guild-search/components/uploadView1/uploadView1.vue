@@ -80,7 +80,7 @@ export default {
           const tempFilePath = res.tempFilePaths[0];
           console.log(tempFilePath);
           uni.uploadFile({
-            url: "https://apitest.makilive.com/upload/file",
+            url: "http://apitest.makilive.com/upload/file",
             filePath: tempFilePath,
             name: "file",
             header: {

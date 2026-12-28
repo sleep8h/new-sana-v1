@@ -1,11 +1,11 @@
 // 获取环境变量
 const env = import.meta.env.VITE_APP_ENV || "development";
-const baseApi = import.meta.env.VITE_API_URL || "https://apitest.makilive.com";
+const baseApi = import.meta.env.VITE_API_URL || "http://apitest.makilive.com";
 
 // 配置不同环境的API地址
 const envConfig = {
   development: {
-    baseApi: "https://apitest.makilive.com/",
+    baseApi: "http://apitest.makilive.com/",
   },
   production: {
     baseApi: "https://api.sanalive.online/",

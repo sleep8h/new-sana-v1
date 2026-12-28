@@ -5,7 +5,7 @@
         "title": "H5 测试环境",
         "env": {
           "UNI_PLATFORM": "h5",
-          "UNI_VITE_API_BASE": "https://apitest.makilive.com/",
+          "UNI_VITE_API_BASE": "http://apitest.makilive.com/",
           "UNI_NODE_ENV": "development"
         }
       },

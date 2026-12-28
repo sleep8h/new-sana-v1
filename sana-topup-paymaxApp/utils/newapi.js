@@ -1,6 +1,6 @@
 const apiBaseUrl = "https://api.sanalive.online";
 
-const apiTestUrl = "https://apitest.makilive.com";
+const apiTestUrl = "http://apitest.makilive.com";
 const productUrl = "https://api.sanalive.online";
 
 // 将对象转换为 URL 查询字符串

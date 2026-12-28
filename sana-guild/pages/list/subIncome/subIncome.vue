@@ -75,7 +75,7 @@ export default {
       isBottom: false,
       pageNum: 1,
       isShow: false,
-      defaultSana: "https://apitest.makilive.com/asset/image/sana_icon.png",
+      defaultSana: "http://apitest.makilive.com/asset/image/sana_icon.png",
       list: {},
       showTime: false,
       timeRanges: [],

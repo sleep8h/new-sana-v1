@@ -54,7 +54,7 @@ export default {
     return {
       value: 10,
       max: 100,
-      defaultPic: "https://apitest.makilive.com/asset/image/sana_icon.png",
+      defaultPic: "http://apitest.makilive.com/asset/image/sana_icon.png",
     };
   },
   computed: {
